@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="46" viewBox="0 0 160 46" role="img" aria-label="Website">
+<title>Website</title>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.a{animation:b 7.5s linear infinite both}
+.p{animation:p 7.5s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+.f{animation:f 7.5s linear infinite both}
+.k{animation:k 1.1s steps(1) infinite}
+@keyframes b{0%{opacity:0}4.67%{opacity:1}76%{opacity:1}82%{opacity:0}100%{opacity:0}}
+@keyframes p{0%{opacity:0;transform:scale(.2)}4.67%{opacity:1;transform:scale(1)}76%{opacity:1;transform:scale(1)}82%{opacity:0;transform:scale(.2)}100%{opacity:0;transform:scale(.2)}}
+@keyframes f{0%{fill-opacity:0}4.67%{fill-opacity:1}76%{fill-opacity:1}82%{fill-opacity:0}100%{fill-opacity:0}}
+@keyframes k{0%{opacity:1}50%{opacity:0}}
+.d4{animation-delay:0.2s}.d7{animation-delay:0.35s}
+
+@media (prefers-reduced-motion:reduce){.a,.p,.f,.k,.s{animation:none!important}.s{opacity:0}}
+</style>
+
+<rect x="0.5" y="0.5" width="159" height="45" rx="8" fill="#ffffff" stroke="#d0d7de"/><g class="p d4"><path transform="translate(39.2 14) scale(1.125)" fill="#ff3b30" fill-rule="evenodd" d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM5.78 8.75a9.64 9.64 0 0 0 1.363 4.177c.255.426.542.832.857 1.215.245-.296.551-.705.857-1.215A9.64 9.64 0 0 0 10.22 8.75Zm4.44-1.5a9.64 9.64 0 0 0-1.363-4.177c-.307-.51-.612-.919-.857-1.215a9.927 9.927 0 0 0-.857 1.215A9.64 9.64 0 0 0 5.78 7.25Zm-5.944 1.5H1.543a6.507 6.507 0 0 0 4.666 5.5c-.123-.181-.24-.365-.352-.552-.715-1.192-1.437-2.874-1.581-4.948Zm-2.733-1.5h2.733c.144-2.074.866-3.756 1.58-4.948.12-.197.237-.381.353-.552a6.507 6.507 0 0 0-4.666 5.5Zm10.181 1.5c-.144 2.074-.866 3.756-1.58 4.948-.12.197-.237.381-.353.552a6.507 6.507 0 0 0 4.666-5.5Zm2.733-1.5a6.507 6.507 0 0 0-4.666-5.5c.123.181.24.365.353.552.714 1.192 1.436 2.874 1.58 4.948Z"/></g><text x="66.2" y="28" font-size="13" font-weight="700" fill="#1f2328" class="a d7">Website</text>
+</svg>

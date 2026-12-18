@@ -1,0 +1,87 @@
+{
+  "login": "ertucuk",
+  "name": "ERTUĞRUL",
+  "fullName": "Ertuğrul Mert",
+  "tagline": "Full stack developer — modern web projeleri üretiyorum",
+  "location": "Türkiye · ertucuk.com",
+  "portrait": "avatar",
+
+  "about": [
+    { "msg": "Next.js, Supabase ve Prisma ile web projeleri geliştiriyorum", "when": "bugün", "head": true },
+    { "msg": "Dart'a Giriş: Flutter'ın dilini sıfırdan anlatan rehberi yayınladım", "when": "Kas 2026" },
+    { "msg": "MongoDB ve HTML başlangıç rehberlerini blogda paylaştım", "when": "Şub 2026" },
+    { "msg": "Ert Software, Bungalov ve Bade Tekstil sitelerini yayına aldım", "when": "projeler" },
+    { "msg": "Afyon Kocatepe Üniversitesi, Bilgisayar Programcılığı", "when": "öğrenci" },
+    { "msg": "init: 12 yaşında ilk satır kodumu yazdım", "when": "yaş 12" }
+  ],
+
+  "stack": [
+    { "icon": "javascript", "label": "JavaScript" },
+    { "icon": "typescript", "label": "TypeScript" },
+    { "icon": "react", "label": "React" },
+    { "icon": "nextdotjs", "label": "Next.js" },
+    { "icon": "nodedotjs", "label": "Node.js" },
+    { "icon": "express", "label": "Express" },
+    { "icon": "python", "label": "Python" },
+    { "icon": "csharp", "label": "C#" },
+    { "icon": "dart", "label": "Dart" },
+    { "icon": "html5", "label": "HTML" },
+    { "icon": "css3", "label": "CSS" },
+    { "icon": "tailwindcss", "label": "Tailwind" },
+    { "icon": "supabase", "label": "Supabase" },
+    { "icon": "prisma", "label": "Prisma" },
+    { "icon": "postgresql", "label": "PostgreSQL" },
+    { "icon": "mysql", "label": "MySQL" },
+    { "icon": "mongodb", "label": "MongoDB" },
+    { "icon": "electron", "label": "Electron" },
+    { "icon": "bun", "label": "Bun" },
+    { "icon": "git", "label": "Git" }
+  ],
+
+  "stats": ["commits", "prs", "issues", "followers", "repos"],
+
+  "languages": {
+    "top": 5,
+    "exclude": [],
+    "fallback": { "TypeScript": 38, "JavaScript": 24, "CSS": 14, "Python": 10, "Dart": 8, "C#": 6 }
+  },
+
+  "projects": [
+    {
+      "name": "ert-software",
+      "badge": "Live",
+      "url": "https://ertsoftware.com.tr",
+      "description": "Ert Software için hizmetleri ve proje portföyünü sunan kurumsal web sitesi.",
+      "tags": ["Next.js", "Supabase", "Tailwind"]
+    },
+    {
+      "name": "ultraslan-uni",
+      "badge": "Live",
+      "url": "https://ultraslanuni.com",
+      "description": "Galatasaraylı üniversiteliler için üyelik başvurulu taraftar derneği sitesi.",
+      "tags": ["Next.js", "Prisma", "Tailwind"]
+    },
+    {
+      "name": "madeira-bungalov",
+      "badge": "Live",
+      "url": "https://madeirabungalov.com",
+      "description": "Sapanca'daki bungalovlar için müsaitlik sorgulama ve 360° turlu rezervasyon sitesi.",
+      "tags": ["Next.js", "Tailwind", "Framer", "MySQL"]
+    },
+    {
+      "name": "bade-tekstil",
+      "badge": "Live",
+      "url": "https://badetekstil.com.tr",
+      "description": "Private label üretim yapan tekstil firması için kurumsal B2B web sitesi.",
+      "tags": ["Next.js", "Tailwind", "PostgreSQL"]
+    }
+  ],
+
+  "links": [
+    { "icon": "globe", "label": "Website", "url": "https://ertucuk.com", "color": "#ff3b30" },
+    { "icon": "instagram", "label": "Instagram", "url": "https://instagram.com/ertumrt" },
+    { "icon": "github", "label": "GitHub", "url": "https://github.com/ertucuk" },
+    { "icon": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/ertucuk/" },
+    { "icon": "mail", "label": "Email", "url": "mailto:ertu@luppux.org", "color": "#ff3b30" }
+  ]
+}
