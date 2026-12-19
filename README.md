@@ -3,7 +3,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg"><img src="assets/light/header.svg" alt="Ertuğrul Mert — Full stack developer — modern web projeleri üretiyorum" width="100%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/about.svg"><img src="assets/light/about.svg" alt="about — git log --graph" width="100%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"><img src="assets/light/stack.svg" alt="stack: JavaScript, TypeScript, React, Next.js, Node.js, Express, Python, C#, Dart, HTML, CSS, Tailwind, Supabase, Prisma, PostgreSQL, MySQL, MongoDB, Electron, Bun, Git" width="100%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg"><img src="assets/light/stats.svg" alt="stats: 146 commits, 1 PRs, 2 issues, 71 followers, 1 repos" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg"><img src="assets/light/stats.svg" alt="stats: 136 commits, 1 PRs, 2 issues, 71 followers, 1 repos" width="100%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/streak.svg"><img src="assets/light/streak.svg" alt="2 contributions in the last year" width="100%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"><img src="assets/light/projects.svg" alt="projects" width="100%"></picture>
 <a href="https://ertsoftware.com.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/project-1.svg"><img src="assets/light/project-1.svg" alt="ert-software: Ert Software için hizmetleri ve proje portföyünü sunan kurumsal web sitesi." width="49%"></picture></a>
